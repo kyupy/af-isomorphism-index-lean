@@ -2,7 +2,7 @@
 
 **kyupy · v1.0.0**
 
-**Read online:** [Complete theorem](THEOREM.md) · [Lean proof](lean/AFExactSemanticIndexComplete.lean) · [Verification](VERIFICATION.md) · [Reproduce](REPRODUCE.md)
+**Read online:** [Proof guide](PROOF-GUIDE.md) · [Complete theorem](THEOREM.md) · [Lean proof](lean/AFExactSemanticIndexComplete.lean) · [Verification](VERIFICATION.md) · [Reproduce](REPRODUCE.md)
 
 **Cite:** kyupy (2026), *A Fixed-Target Isomorphism Index Set for Simple AF Algebras Is Σ¹₁-Complete*, v1.0.0. [DOI: 10.5281/zenodo.24866327](https://doi.org/10.5281/zenodo.24866327).
 
