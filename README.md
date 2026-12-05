@@ -1,12 +1,12 @@
 # A Fixed-Target Isomorphism Index Set for Simple AF Algebras Is Σ¹₁-Complete
 
+There is a fixed simple unital complex AF C*-algebra A★ with a unique tracial state for which the following set of program indices is lightface Σ¹₁-complete under primitive-recursive many-one reductions: the indices that validly present a C*-algebra *-isomorphic to A★ by computing arbitrarily precise rational intervals for norms of rational *-words.
+
+**Read online:** [Proof guide](PROOF-GUIDE.md) · [Exact theorem](THEOREM.md) · [Verification](VERIFICATION.md) · [Reproduce](REPRODUCE.md) · [Cite: Zenodo DOI](https://doi.org/10.5281/zenodo.24866327)
+
 **kyupy · v1.0.0**
 
-**Read online:** [Proof guide](PROOF-GUIDE.md) · [Complete theorem](THEOREM.md) · [Lean proof](lean/AFExactSemanticIndexComplete.lean) · [Verification](VERIFICATION.md) · [Reproduce](REPRODUCE.md)
-
 **Cite:** kyupy (2026), *A Fixed-Target Isomorphism Index Set for Simple AF Algebras Is Σ¹₁-Complete*, v1.0.0. [DOI: 10.5281/zenodo.24866327](https://doi.org/10.5281/zenodo.24866327).
-
-There is a fixed simple unital complex AF C*-algebra A★ with a unique tracial state for which the following set of program indices is lightface Σ¹₁-complete under primitive-recursive many-one reductions: the indices that validly present a C*-algebra *-isomorphic to A★ by computing arbitrarily precise rational intervals for norms of rational *-words.
 
 The statement concerns all raw indices. Malformed or partial programs that do not present an algebra are excluded. The hardness reduction always outputs valid presentations of simple unital monotracial AF algebras, including on negative inputs. All algebras in the reduction have the same values as A★ on the specified closed finitary real-valued tracial norm-ball sentences.
 
