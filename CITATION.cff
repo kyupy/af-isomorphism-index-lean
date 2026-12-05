@@ -5,7 +5,7 @@ version: 1.0.0
 doi: 10.5281/zenodo.24866327
 type: software
 authors:
-  - name: "Operator Algebras in Lean"
+  - family-names: "kyupy"
 license: Apache-2.0
 keywords:
   - AF C*-algebras
