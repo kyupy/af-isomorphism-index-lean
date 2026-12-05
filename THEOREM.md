@@ -1,5 +1,7 @@
 # The theorem and its exact coding conventions
 
+[Read the proof guide in natural language](PROOF-GUIDE.md).
+
 ## Fixed target
 
 There is a fixed computably presented simple unital complex AF C*-algebra A★ with exactly one tracial state. The set of natural numbers coding valid ordinary partial-recursive norm programs presenting a C*-algebra *-isomorphic to A★ is lightface Σ¹₁-complete under primitive-recursive many-one reductions. Invalid codes are not members. The hardness witnesses always give valid presentations of simple unital uniquely tracial AF algebras. For this uniformly constructed family, every closed sentence in the specified finitary real-valued tracial norm-ball language has the same value as in A★.
