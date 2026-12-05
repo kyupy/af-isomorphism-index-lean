@@ -1,0 +1,39 @@
+{
+  "scope": "genuine fixed-target raw index set",
+  "base_manifest_sha256": "1999b4ee7931865de0334ca40a1d0ca7e1c1eb4f6b6430d6320826a0bfe1f358",
+  "extension_manifest_sha256": "d3438c88440e2633e773cf49507e2fa9d6e1a0e90c9ecd4c8613ec7840898b77",
+  "source_counts": {
+    "base": 193,
+    "extension": 70,
+    "terminals": 2
+  },
+  "authored_terminal_closure": 264,
+  "lean": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "native": "passed",
+  "native_roots": [
+    "AFExactUpper.genuine_upper",
+    "AFExactUpper.genuine_arithmetic_complete",
+    "AFExactUpper.fits_iff_presents"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "terminal_sources_sha256": {
+    "AFExactNumericVerifiedJoin.lean": "a0e730d8aab9a09ff053dc1865644a39d4a900f72cb6701b8987d56ef301782e",
+    "AFExactSemanticIndexComplete.lean": "af83ff0816eb9a700eb1613f2600be60b2c3aae143414b33ba963c0445462f53"
+  },
+  "root_olean_sha256": "8311bc3abc61c38748a6693d146e68a76fe2eb2c91e141b9abaa0c3f6b1c98ca",
+  "independent": "passed",
+  "independent_roots": [
+    "AFExactUpper.genuine_upper",
+    "AFExactUpper.genuine_arithmetic_complete"
+  ],
+  "export_sha256": "d1fa629911496f0bd268e0ec53b78c4e5f276f86f2a0a086e48dba6d6f761edb",
+  "export_bytes": 479478087,
+  "same_export_bytes_as_reference": true,
+  "nanoda_result": "Checked 66372 declarations with no errors",
+  "replay_execution": "Fresh authored objects in one output tree; continued after an interrupted native build and explicitly resumed the independent export with the pinned Lean on PATH."
+}

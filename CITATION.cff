@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this proof artifact, cite this release."
+title: "A Fixed-Target Isomorphism Index Set for Simple AF Algebras Is Σ¹₁-Complete"
+version: 1.0.0
+doi: 10.5281/zenodo.24866327
+type: software
+authors:
+  - name: "Operator Algebras in Lean"
+license: Apache-2.0
+keywords:
+  - AF C*-algebras
+  - computable presentations
+  - isomorphism index set
+  - Lean 4

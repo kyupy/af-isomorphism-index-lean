@@ -1,0 +1,6 @@
+__pycache__/
+*.olean
+*.ilean
+*.olean.*
+*.ndjson
+*.log
