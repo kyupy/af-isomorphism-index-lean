@@ -1,8 +1,10 @@
 # A Fixed-Target Isomorphism Index Set for Simple AF Algebras Is Σ¹₁-Complete
 
-**Operator Algebras in Lean · v1.0.0 · Lean 4 proof artifact**
+**kyupy · v1.0.0**
 
-[Zenodo version DOI: 10.5281/zenodo.24866327](https://doi.org/10.5281/zenodo.24866327)
+**Read online:** [Complete theorem](THEOREM.md) · [Lean proof](lean/AFExactSemanticIndexComplete.lean) · [Verification](VERIFICATION.md) · [Reproduce](REPRODUCE.md)
+
+**Cite:** kyupy (2026), *A Fixed-Target Isomorphism Index Set for Simple AF Algebras Is Σ¹₁-Complete*, v1.0.0. [DOI: 10.5281/zenodo.24866327](https://doi.org/10.5281/zenodo.24866327).
 
 There is a fixed simple unital complex AF C*-algebra A★ with a unique tracial state for which the following set of program indices is lightface Σ¹₁-complete under primitive-recursive many-one reductions: the indices that validly present a C*-algebra *-isomorphic to A★ by computing arbitrarily precise rational intervals for norms of rational *-words.
 
@@ -10,7 +12,7 @@ The statement concerns all raw indices. Malformed or partial programs that do no
 
 ## Relation to existing work
 
-[Eagle, Goldbring and McNicholl (2026), §12](https://arxiv.org/abs/2602.06882) establish Σ¹₁-completeness for the **two-index** isomorphism problem for commutative AF algebras (Theorem 12.7) and ask about the simple AF case (Question 12.10). Their Π⁰₂ result for the index set of the *class* of simple AF algebras (Theorem 12.5) is a different membership problem, with no target isomorphism class fixed. The theorem here gives the stronger fixed-target lower bound in the stated computable norm-presentation setting, and in particular yields the usual two-index lower bound in that setting. The ordinary analytic upper bound for two-index isomorphism then gives completeness; see the coding translation in [THEOREM.md](THEOREM.md). This artifact makes no priority claim.
+[Eagle, Goldbring and McNicholl (2026), §12](https://arxiv.org/abs/2602.06882) establish Σ¹₁-completeness for the **two-index** isomorphism problem for commutative AF algebras (Theorem 12.7) and ask about the simple AF case (Question 12.10). Their Π⁰₂ result for the index set of the *class* of simple AF algebras (Theorem 12.5) is a different membership problem, with no target isomorphism class fixed. The theorem here gives the stronger fixed-target lower bound in the stated computable norm-presentation setting, and in particular yields the usual two-index lower bound in that setting. The ordinary analytic upper bound for two-index isomorphism then gives completeness; see the coding translation in [THEOREM.md](THEOREM.md).
 
 [De Bondt, Vaccaro, Veličković and Vignati, *Games on AF-Algebras*](https://arxiv.org/abs/2204.04087) establish relationships between the logical theories of AF algebras and their ordered K₀ groups, including examples of arbitrarily high Scott rank. That is complementary to the effective fixed-target classification and the agreement of finitary tracial sentence values in the family here.
 
